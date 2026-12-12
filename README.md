@@ -1,4 +1,11 @@
 ## Hi there 👋
+# I'm Siyu Chen
+
+I am a student at **上海财经大学/Shanghai University of Finance and Economics**, majoring in **统计学实验班/Statistics**.
+
+- 🔭 I'm currently learning Time Series & Generative Rec.
+- 📫 How to reach me: **2024110091@stu.sufe.edu.cn** (or gmail on github)
+- 🏫 Affiliation: 上海财经大学/Shanghai University of Finance and Economics
 
 <!--
 **cccchensy/cccchensy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
