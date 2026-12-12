@@ -1,5 +1,5 @@
-## Hi there 👋
-# I'm Siyu Chen
+# Hi there 👋
+### I'm Siyu Chen
 
 I am a student at **上海财经大学/Shanghai University of Finance and Economics**, majoring in **统计学实验班/Statistics**.
 
